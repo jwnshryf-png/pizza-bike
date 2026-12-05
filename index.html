@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بيتزا بايك | Pizza Bike - مطعم بيتزا في بني سويف</title>
+<meta name="description" content="بيتزا بايك في بني سويف. المنيو كامل بالأسعار: بيتزا، فرايز، دجاج، صوصات ومشروبات. مول فندق توليب الخلفي، بجوار ديوان عام المحافظة.">
+<meta name="theme-color" content="#F28C1B">
+<meta property="og:title" content="بيتزا بايك | Pizza Bike">
+<meta property="og:description" content="المنيو كامل بالأسعار. مول فندق توليب الخلفي، بني سويف.">
+<meta property="og:image" content="img/logo-round.png">
+<link rel="icon" href="img/logo-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-on">
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-stage">
+    <div class="pz whole"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+    <div class="pz q q1"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+    <div class="pz q q2"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+    <div class="pz q q3"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+    <div class="pz q q4"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+    <span class="cut cut-v"></span>
+    <span class="cut cut-h"></span>
+  </div>
+  <button class="intro-skip" id="introSkip" type="button">تخطي</button>
+</div>
+
+<a class="skip" href="#menu">تخطَّ إلى المنيو</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="بيتزا بايك">
+      <img src="img/logo-round.png" alt="" width="44" height="44">
+      <span class="brand-ar">بيتزا بايك</span>
+      <span class="brand-en">Pizza Bike</span>
+    </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#menu">المنيو</a>
+      <a href="#about">عن المطعم</a>
+      <a href="#contact">التواصل</a>
+    </nav>
+    <a class="btn btn-primary head-call" href="tel:01095377770">اتصل واطلب</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">بني سويف · مول فندق توليب الخلفي</p>
+        <h1>بيتزا على <em>العجلة</em><br>للباب عندك</h1>
+        <p class="lede">منيو كامل بالأسعار: بيتزا، فرايز، دجاج، صوصات ومشروبات. الطلب بالتليفون.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:01095377770">اتصل واطلب</a>
+          <a class="btn btn-line" href="#menu">شوف المنيو</a>
+        </div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="spin"><img src="img/pizza-whole.webp" alt="" width="340" height="340"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>أرقام الطلبات</dt><dd><a href="tel:01095377770" dir="ltr">0109 537 7770</a></dd></div>
+        <div><dt>العنوان</dt><dd>مول فندق توليب الخلفي</dd></div>
+        <div><dt>مواعيد العمل</dt><dd>12 ظهراً حتى 3 صباحاً</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>بيتزا</span><i>·</i><span>فرايز</span><i>·</i><span>دجاج</span><i>·</i><span>سينابيتس</span><i>·</i><span>صوصات</span><i>·</i><span>مشروبات</span><i>·</i>
+    <span>بيتزا</span><i>·</i><span>فرايز</span><i>·</i><span>دجاج</span><i>·</i><span>سينابيتس</span><i>·</i><span>صوصات</span><i>·</i><span>مشروبات</span><i>·</i>
+    <span>بيتزا</span><i>·</i><span>فرايز</span><i>·</i><span>دجاج</span><i>·</i><span>سينابيتس</span><i>·</i><span>صوصات</span><i>·</i><span>مشروبات</span><i>·</i>
+  </div></div>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <p class="eyebrow">المنيو</p>
+        <h2>كل الأصناف والأسعار</h2>
+        <p class="sec-sub">الأسعار بالجنيه المصري زي ما هي مطبوعة في منيو المطعم. للطلب اتصل على أرقام المطعم.</p>
+      </header>
+      <div class="menu-tools">
+        <div class="search"><label class="sr-only" for="q">ابحث في المنيو</label>
+          <input id="q" type="search" placeholder="ابحث عن صنف… مثلاً رانش" autocomplete="off"></div>
+        <div class="tabs" id="tabs" role="tablist" aria-label="أقسام المنيو"></div>
+      </div>
+      <div id="menuGrid"></div>
+      <p id="empty" class="empty" hidden>مفيش صنف بالاسم ده. جرّب كلمة تانية.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-in">
+      <div data-reveal>
+        <p class="eyebrow">عن المطعم</p>
+        <h2>بيتزا بايك، بني سويف</h2>
+        <p>مطعم بيتزا في بني سويف، من 2021. بيتزا بثلاث مقاسات M و L و XXL، وفرايز ودجاج وصوصات ومشروبات.</p>
+        <p class="mt-s">الطلب والاستفسار على التليفون، من أرقام المطعم تحت.</p>
+      </div>
+      <figure class="about-photo" data-reveal>
+        <img src="img/logo-round.png" alt="شعار بيتزا بايك" width="320" height="320" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <p class="eyebrow">التواصل</p>
+        <h2>تعرف توصلنا إزاي</h2>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-card" data-reveal>
+          <h3>العنوان</h3>
+          <p>مول فندق توليب الخلفي، بجوار ديوان عام محافظة بني سويف</p>
+          <a class="link" href="https://www.google.com/maps/place/Pizza+Bike+restaurant/@29.0636429,31.1023274,17z" target="_blank" rel="noopener">افتح على الخريطة</a>
+        </div>
+        <div class="contact-card" data-reveal>
+          <h3>أرقام الطلبات</h3>
+          <ul class="phones" dir="ltr">
+            <li><a class="phone" href="tel:01095377770">0109 537 7770</a></li>
+            <li><a class="phone" href="tel:01023333863">0102 333 3863</a></li>
+          </ul>
+          <h3 class="mt">تابعنا</h3>
+          <p><a class="link" href="https://www.facebook.com/pizzabikerestaurant/" target="_blank" rel="noopener">Facebook · Pizzabikerestaurant</a></p>
+          <p><a class="link" href="https://www.instagram.com/Pizzabike.eg/" target="_blank" rel="noopener">Instagram · Pizzabike.eg</a></p>
+        </div>
+        <div class="contact-card" data-reveal>
+          <h3>مواعيد العمل</h3>
+          <p>يومياً من 12 ظهراً حتى 3 صباحاً</p>
+          <p>ماعدا الجمعة من 2 ظهراً حتى 3 صباحاً</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div><span class="brand-ar">بيتزا بايك</span><p class="muted">مول فندق توليب الخلفي، بني سويف</p></div>
+    <p class="muted small">النسخة دي للمنيو والتصميم. الطلب بالتليفون.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:01095377770">اتصل واطلب</a>
+  <a class="btn btn-dark" href="tel:01023333863" dir="ltr">0102 333 3863</a>
+</div>
+
+<script src="menu-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
